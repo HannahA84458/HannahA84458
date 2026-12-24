@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hey folks, I'm HannahA84458 🔧
 
-<!--
-**HannahA84458/HannahA84458** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer science student who loves digital art
 
-Here are some ideas to get you started:
+**What do you do?**
+I'm a computer science student. Learning by breaking. Based in Boston, USA.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do outside of code?**
+Loves manga. Trying to keep the plants alive.
+
+**What are you working on right now?**
+Building a local-first app; Around Boston, USA; Learning PHP and SQL.
+
+**What are you interested in?**
+Mostly automation and Linux.
+
+_That's all for now — have a great day._
+
+---
+
+_Simplicity is prerequisite for reliability. — Edsger W. Dijkstra_
